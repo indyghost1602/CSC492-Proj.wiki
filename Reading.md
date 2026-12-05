@@ -1,6 +1,5 @@
 # Reading
 
-The reading list should explain what each source contributes to the research question, not only list citations.
 
 ## Initial sources
 
