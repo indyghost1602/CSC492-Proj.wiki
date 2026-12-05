@@ -30,5 +30,5 @@ The application is organized into the following major areas:
 
 ## Project status
 
-The repository currently contains the core Spring Boot structure, genre-tree model, controllers, persistence layer, data loader, and a browser interface. Performance measurements, usability observations, and a finalized evaluation plan should be added to the [Results](Results) page as the project is tested.
+The repository currently contains the core Spring Boot structure, genre-tree model, controllers, persistence layer, data loader, and a browser interface.
 
