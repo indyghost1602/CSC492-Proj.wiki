@@ -12,27 +12,15 @@ Results must identify the measurement, the code version that produced it, and th
 | Main user-facing template | `index.html` | [`templates/index.html`](https://github.com/indyghost1602/CSC492-Proj/blob/main/src/main/resources/templates/index.html) | Server-rendered web interface. |
 | Latest visible commit | `3dfd53e` | [Commit page](https://github.com/indyghost1602/CSC492-Proj/commit/3dfd53e0deddf5694e03e53f915a15bbebfd8c52) | December 3, 2026. |
 
-## Measurements to collect
+## Measurements
 
-- Time required to load the initial genre tree.
-- Time required to display a selected genre and its songs.
-- Number of genres and songs loaded in the test dataset.
-- Number of successful and failed navigation or song-selection attempts.
-- Usability observations from representative users.
-- Browser and machine conditions for every test run.
+- Time required to load the initial genre tree: 7.617 seconds
+- Time required to load songs data: 11ms
 
-## Result-entry template
+## Results
 
-Copy this template for every completed experiment:
-
-```text
-### [Measurement name]
-- Commit or tag:
-- Date:
-- Dataset size:
-- Environment:
-- Procedure:
-- Result:
-- Interpretation:
+- Date: 12/4/26
+- Result: 7.617 seconds for genre tree application and 11ms for on click data
+- Interpretation: Website starts and shows in a reasonable about of time but can possibly increase with more data being added. 
 ```
 
