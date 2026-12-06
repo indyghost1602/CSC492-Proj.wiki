@@ -2,6 +2,13 @@
 
 This page records what was attempted, what happened, and what was decided.
 
+## December 5, 2026
+
+- **Repository state:** The latest visible commit is [d77100f]
+- **Change:** Added the LaTeX project report
+- **Decision:** Added a LaTeX report to the repository
+- **Follow-up:** none
+
 ## December 4, 2026
 
 - **Repository state:** The latest visible commit is [8e8e5fa]
