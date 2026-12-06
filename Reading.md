@@ -12,6 +12,7 @@
 4. **Ben Shneiderman, “The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations”** — provides a framework for thinking about overview, zoom, filtering, and details when users explore structured information.
    - <https://www.cs.umd.edu/~ben/papers/Shneiderman1996-eyes.pdf>
 
+
 ## Reading-entry template
 
 For each additional paper or source, record:
